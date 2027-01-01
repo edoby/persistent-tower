@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Persistent Tower</string>
+    <string name="title_activity_main">Persistent Tower</string>
+    <string name="package_name">io.github.edoby.persistenttower</string>
+    <string name="custom_url_scheme">io.github.edoby.persistenttower</string>
+</resources>
